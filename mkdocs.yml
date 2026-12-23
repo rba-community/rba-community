@@ -101,9 +101,6 @@ extra_css:
 
 extra:
   social:
-    - icon: material/google-drive
-      link: https://drive.google.com/drive/folders/1t514OI5obxInEmM8PzQZz-JIgcL2LE9G
-      name: The RBA Community Google Drive
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/groups/12702283/
       name: The RBA Community LinkedIn Group
